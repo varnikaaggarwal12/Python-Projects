@@ -1,0 +1,8 @@
+INFO Application started successfully
+INFO User logged in
+WARNING Disk usage is high
+INFO Processing request
+ERROR Database connection failed
+INFO Retrying connection
+WARNING Memory usage exceeded threshold
+INFO Application stopped
